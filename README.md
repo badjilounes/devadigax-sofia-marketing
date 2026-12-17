@@ -38,41 +38,42 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Hunter.io](https://hunter.io/) - Find professional email addresses quickly.
 - [Snov.io](https://snov.io/) - Email finding, verification, and outreach automation.
 - [FairValid](https://fairvalid.com) - Verify email addresses and find B2B contacts through a web app, API, or authenticated MCP connector.
-- [Revenue Scout](https://revenuescout.ai/) - Finds and prioritizes public social conversations that match a business offer, with source evidence and reply drafts for review.
+- [Revenue Scout](https://revenuescout.ai/) - Find and prioritize public social media conversations relevant to a product.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - Lead generation and prospecting on LinkedIn.
 
 ## Social Media Tools
+- [Best IG Captions](https://bestigcaptions.com/instagram-caption-generator/) - Find Instagram captions by mood, topic, tone and length.
 - [Buffer](https://buffer.com/) - Social media scheduling, analytics, and engagement platform.
-- [SpokesX](https://www.spokesx.com/) - AI spokesperson and short-form social video marketing workspace with brand profiles, reusable AI actors, upfront credit quotes, pre-publish review, and free browser planning tools.
+- [SpokesX](https://www.spokesx.com/) - Create short marketing videos with AI presenters.
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable AI-agent skills for planning, adapting, reviewing, scheduling, and publishing social media content through BulkPublish.
 - [Hootsuite](https://hootsuite.com/) - Manage all social media in one dashboard.
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
-- [OpenSparta](https://opensparta.com/en) - Telegram marketing workspace for teams and agencies that combines account and proxy operations, relevant-conversation discovery, and campaign workflows.
+- [OpenSparta](https://opensparta.com/en) - Automate Telegram replies and qualify leads.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
-- [Chime Scheduler](https://schedule.getchime.co) - Free Buffer and Hootsuite alternative for 15 networks, run from ChatGPT or Claude: $0 a month for 5 channels, where Buffer charges $30, Postiz $29 and Sprout Social $99. X posts cost 5 cents, or 75 cents with a link.
+- [Chime Scheduler](https://schedule.getchime.co) - Schedule social media posts from an AI assistant.
 
 ## SEO Tools
 - [Ahrefs](https://ahrefs.com/) - All-in-one SEO toolset for backlink analysis, keyword research, and site audits.
 - [SEMrush](https://www.semrush.com/) - Comprehensive digital marketing suite for SEO, PPC, and content marketing.
 - [Moz](https://moz.com/) - SEO software with link building, keyword research, and rank tracking.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) - SEO and keyword research tool for content marketers.
-- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Free open-source MCP server connecting AI assistants to Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-visibility checks.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Connect AI assistants to Search Console, GA4 and Bing Webmaster Tools.
 
 ## Content Marketing Tools
 - [Grammarly](https://www.grammarly.com/) - AI-powered writing assistant.
 - [SurferSEO](https://surferseo.com/) - SEO content strategy and optimization platform.
 - [BuzzSumo](https://buzzsumo.com/) - Discover top-performing content and trending influencers.
 - [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Works with Claude and ChatGPT.
-- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) - Free open-source MCP server that writes, scores, and publishes SEO articles to WordPress, Ghost, Notion, Shopify, and HubSpot.
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) - Draft, score and publish SEO articles through an MCP server.
 
 ## Analytics and Reporting Tools
 - [Google Analytics](https://analytics.google.com/) - Industry-standard web analytics platform.
 - [Hotjar](https://www.hotjar.com/) - Heatmaps, session recordings, and user feedback.
 - [Mixpanel](https://mixpanel.com/) - Product and user analytics for growth teams.
-- [Nolyn influencer campaign report](https://www.nolyn.ai/tools/influencer-campaign-report) - Organizes creator campaign results into a report for the brand or agency that commissioned the work.
+- [Nolyn influencer campaign report](https://www.nolyn.ai/tools/influencer-campaign-report) - Compile influencer campaign results into a client report.
 - [Supermetrics](https://supermetrics.com/) - Automate marketing reporting across multiple platforms.
-- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Ask questions about connected advertising, web analytics, and CRM data to analyze cross-channel marketing performance.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyze advertising, web analytics and CRM data across channels.
 - [Vaneform](https://vaneform.com/) - Free website traffic checker for monthly visits, trends and visitor sources on any domain.
 
 ## Advertising Tools
@@ -81,7 +82,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [AdEspresso](https://adespresso.com/) - Facebook, Instagram, and Google Ads management and optimization.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [AdMapix](https://www.admapix.com/) - AI ad creative intelligence for competitor research and market signal analysis across mobile games, apps, and ecommerce.
-- [Adspy](https://www.adspy.sh/) - MCP server for Claude, ChatGPT and Codex to research a brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts.
+- [Adspy](https://www.adspy.sh/) - Research public ads and social media posts through an MCP server.
 
 ## Landing Page Builders
 - [Unbounce](https://unbounce.com/) - Build high-converting landing pages without coding.
@@ -92,7 +93,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [ActiveCampaign](https://www.activecampaign.com/) - Marketing automation, CRM, and email marketing platform.
 - [Marketo](https://www.marketo.com/) - Adobe's marketing automation platform for enterprise.
 - [Drip](https://www.drip.com/) - Ecommerce marketing automation for growing brands.
-- [Lead Scorer](https://lead-scorer.com/mcp-server) - B2B workspace with an MCP connector for market monitoring, LinkedIn scheduling, prospect scoring, and deal tracking.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - Monitor sales opportunities and schedule LinkedIn posts through an AI assistant.
 
 ---
 
