@@ -46,6 +46,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable AI-agent skills for planning, adapting, reviewing, scheduling, and publishing social media content through BulkPublish.
 - [Hootsuite](https://hootsuite.com/) - Manage all social media in one dashboard.
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
+- [OpenSparta](https://opensparta.com/en) - Telegram marketing workspace for teams and agencies that combines account and proxy operations, relevant-conversation discovery, and campaign workflows.
 - [Canva](https://www.canva.com/) - Easy-to-use design tool for social media graphics and ads.
 - [SocialEcho](https://www.socialecho.cn/) - AI-assisted social media content creation, scheduling, publishing, inbox management and analytics.
 - [Chime Scheduler](https://schedule.getchime.co) - Free Buffer and Hootsuite alternative for 15 networks, run from ChatGPT or Claude: $0 a month for 5 channels, where Buffer charges $30, Postiz $29 and Sprout Social $99. X posts cost 5 cents, or 75 cents with a link.
