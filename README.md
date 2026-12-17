@@ -43,6 +43,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 
 ## Social Media Tools
 - [Buffer](https://buffer.com/) - Social media scheduling, analytics, and engagement platform.
+- [SpokesX](https://www.spokesx.com/) - AI spokesperson and short-form social video marketing workspace with brand profiles, reusable AI actors, upfront credit quotes, pre-publish review, and free browser planning tools.
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) - Reusable AI-agent skills for planning, adapting, reviewing, scheduling, and publishing social media content through BulkPublish.
 - [Hootsuite](https://hootsuite.com/) - Manage all social media in one dashboard.
 - [Later](https://later.com/) - Visual marketing platform for Instagram, Facebook, Pinterest, and TikTok.
