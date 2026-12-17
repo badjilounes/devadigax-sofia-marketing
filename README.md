@@ -53,12 +53,14 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [SEMrush](https://www.semrush.com/) - Comprehensive digital marketing suite for SEO, PPC, and content marketing.
 - [Moz](https://moz.com/) - SEO software with link building, keyword research, and rank tracking.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) - SEO and keyword research tool for content marketers.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Free open-source MCP server connecting AI assistants to Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-visibility checks.
 
 ## Content Marketing Tools
 - [Grammarly](https://www.grammarly.com/) - AI-powered writing assistant.
 - [SurferSEO](https://surferseo.com/) - SEO content strategy and optimization platform.
 - [BuzzSumo](https://buzzsumo.com/) - Discover top-performing content and trending influencers.
 - [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Works with Claude and ChatGPT.
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) - Free open-source MCP server that writes, scores, and publishes SEO articles to WordPress, Ghost, Notion, Shopify, and HubSpot.
 
 ## Analytics and Reporting Tools
 - [Google Analytics](https://analytics.google.com/) - Industry-standard web analytics platform.
