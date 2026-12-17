@@ -38,6 +38,7 @@ A curated list of awesome Digital Marketing tools, platforms, and resources to g
 - [Hunter.io](https://hunter.io/) - Find professional email addresses quickly.
 - [Snov.io](https://snov.io/) - Email finding, verification, and outreach automation.
 - [FairValid](https://fairvalid.com) - Verify email addresses and find B2B contacts through a web app, API, or authenticated MCP connector.
+- [Revenue Scout](https://revenuescout.ai/) - Finds and prioritizes public social conversations that match a business offer, with source evidence and reply drafts for review.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - Lead generation and prospecting on LinkedIn.
 
 ## Social Media Tools
